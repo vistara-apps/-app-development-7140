@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 216, 100%, 50%;
+  --accent: 170, 100%, 40%;
+  --bg: 216, 20%, 12%;
+  --surface: 216, 20%, 15%;
+  --text-primary: 0, 0%, 95%;
+  --text-secondary: 0, 0%, 75%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: hsl(var(--bg));
+  color: hsl(var(--text-primary));
+}
+
+#root {
+  min-height: 100vh;
+}
